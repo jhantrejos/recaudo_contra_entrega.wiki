@@ -1,4 +1,5 @@
 Welcome to the recaudo_contra_entrega wiki!
+
 Hecho por: Jhan Karlo Trejos Lerma
 
 **Reto Técnico (Ingeniero de Automatización)**
